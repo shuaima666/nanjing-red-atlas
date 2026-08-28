@@ -4,6 +4,7 @@
 
 ## 项目状态
 
+- 正式访问地址：[https://shuaima666.github.io/nanjing-red-atlas/](https://shuaima666.github.io/nanjing-red-atlas/)
 - 版本：v1.0 / Release Candidate
 - 正式数据：8 个南京红色坐标
 - 已核验资料来源：12 条
@@ -70,13 +71,13 @@ FieldRecord 只能增加 FIELD ENHANCED 标识，不能替代数字研究成熟�
 
 ## 二维码与部署
 
-获得正式公网 URL 后运行：
+正式发布二维码编码地址为 `https://shuaima666.github.io/nanjing-red-atlas/`。重新生成时运行：
 
 ```bash
-npm run qr -- https://example.com
+npm run qr -- https://shuaima666.github.io/nanjing-red-atlas/
 ```
 
-脚本生成 `public/qr/nanjing-red-atlas.png`。没有正式 URL 时不得使用 localhost 或虚构地址生成发布二维码。
+脚本生成 `public/qr/nanjing-red-atlas.png`。发布二维码只编码上述正式 HTTPS 地址，不得使用 localhost 或其他临时地址。
 
 ## GitHub Pages 发布
 

@@ -16,15 +16,16 @@
 - [ ] 全部外链人工点击确认
 - [x] SEO 元信息
 - [x] production build
-- [ ] deployment URL
-- [ ] QR code
+- [x] deployment URL
+- [x] QR code
 - [ ] final screenshots
 - [ ] final screen recording
 
 ## GitHub Pages 部署后验收
 
 - [ ] GitHub Actions 成功
-- [ ] 正式 Pages URL 可访问
+- [x] 正式 Pages URL 可访问
+- [x] 电脑访问
 - [ ] 首页加载
 - [ ] CSS 加载
 - [ ] favicon 加载
@@ -36,6 +37,6 @@
 - [ ] Digital Presence
 - [ ] Data Provenance
 - [ ] 所有外链
-- [ ] 手机访问
-- [ ] 微信内置浏览器访问
-- [ ] 正式二维码
+- [x] 手机访问
+- [x] 微信内置浏览器访问
+- [x] 正式二维码

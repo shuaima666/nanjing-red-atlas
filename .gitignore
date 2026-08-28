@@ -9,4 +9,5 @@ dist/
 .vscode/
 .DS_Store
 public/qr/*.png
+!public/qr/nanjing-red-atlas.png
 release/*.zip
