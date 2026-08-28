@@ -1,0 +1,42 @@
+{
+  "name": "nanjing-red-heritage-digital-atlas",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "test": "vitest run",
+    "build": "tsc -b && vite build",
+    "check": "npm run lint && npm run test && npm run build",
+    "qr": "node scripts/generate-qr.mjs",
+    "package:offline": "node scripts/package-offline.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "4.1.18",
+    "@vitejs/plugin-react": "latest",
+    "leaflet": "latest",
+    "lucide-react": "latest",
+    "qrcode": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-leaflet": "latest",
+    "tailwindcss": "4.1.18"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@types/leaflet": "latest",
+    "@types/node": "26.3.0",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react-hooks": "latest",
+    "eslint-plugin-react-refresh": "latest",
+    "globals": "latest",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "latest",
+    "vite": "latest",
+    "vitest": "latest"
+  }
+}
